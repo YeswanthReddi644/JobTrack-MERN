@@ -15,6 +15,20 @@ A MERN full-stack application that helps users manage job applications, track re
 - Server-side validation and centralized error handling.
 - Protected API routes using JWT authentication.
 
+- ## Screenshots
+
+### Login Page
+![Login Page](screenshots/login.png)
+
+### Dashboard
+![Dashboard](screenshots/dashboard.png)
+
+### Applications
+![Applications](screenshots/applications.png)
+
+### Edit Application
+![Edit Application](screenshots/edit-application.png)
+
 ## Technology Stack
 
 | Layer | Technologies |
